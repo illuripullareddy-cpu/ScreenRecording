@@ -1,0 +1,14 @@
+{
+  "name": "screen-capture-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^38.2.1"
+  },
+  "dependencies": {
+    "screenshot-desktop": "^1.13.0"
+  }
+}
